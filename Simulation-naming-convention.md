@@ -24,6 +24,8 @@ To change `D` change line 67:
 const float death0=0.95, growth0=1.0 ;   // before treatment d-0.95 is default
 ```
 
+When `D=0` it represents no death, while when `D=1` it represents `dealth0=0.95`
+
 Note, this has been modified from the original code, line 76:
 ```c++
 const float driver_balance=1 ; // 1==drivers decrease death, 0==drivers increase growth, intermediate values are also possible
