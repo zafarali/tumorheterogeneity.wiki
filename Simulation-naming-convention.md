@@ -17,7 +17,7 @@ To change `T` uncomment line 62:
 ```c++
 //#define DEATH_ON_SURFACE ; // if defined then cells die on surface only upon treatment, if not then cells die also in the volume
 ```
-as defined by the paper
+as defined by the paper. When `DEATH_ON_SURFACE` is define we interpret it as turnover off.
 
 To change `D` change line 67:
 ```c++
