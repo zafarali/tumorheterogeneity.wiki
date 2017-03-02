@@ -5,18 +5,18 @@
 * D: `const float death0=0, growth0=1.0 ;  `
 
 
-1_0_1
+1_0_d
 * S: `const float driver_adv=0.01;`
 * T: `//#define DEATH_ON_SURFACE ; `
-* D: `const float death0=0.95, growth0=1.0 ;  `
+* D: `const float death0=d, growth0=1.0 ;  `
 
 
 
-1_1_1:
+1_1_d:
 
 * S: `const float driver_adv=0.01;`
 * T: `#define DEATH_ON_SURFACE ; `
-* D: `const float death0=0, growth0=1.0 ;  `
+* D: `const float death0=d, growth0=1.0 ;  `
 
 
 
