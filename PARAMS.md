@@ -19,4 +19,4 @@
 * D: `const float death0=d, growth0=1.0 ;  `
 
 
-
+There are also 10_0_0_108 which represents `driver_adv=0.1` and growth size of `1e8`
